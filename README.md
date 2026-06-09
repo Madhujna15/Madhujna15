@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I'm Madhujna Valluru 👋
 
-<!--
-**Madhujna15/Madhujna15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Graduate — SRM Institute (CGPA: 8.7)
+💻 Full Stack Developer | React.js + Java + Spring Boot
+🤖 Deep Learning | TensorFlow + OpenCV + CNN
+📍 Chennai, India | Open to opportunities
+📧 madhujna14@gmail.com
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+**Frontend:** React.js • Redux • JavaScript • Tailwind CSS • Material-UI
+**Backend:** Java • Spring Boot • REST APIs • SQL
+**AI/ML:** Python • TensorFlow • Keras • CNN • OpenCV
+**Tools:** Git • Postman • Agile
+
+## 🚀 Projects
+| Project | Tech | Status |
+|---|---|---|
+| HRMS Platform | React.js, Redux, Material-UI | ✅ Internship |
+| Job portal | React + Spring Boot + MySQL | 🔨 In Progress |
+
+---
+🔗 [LinkedIn](https://linkedin.com/in/madhujna-valluru-667392227)
+
