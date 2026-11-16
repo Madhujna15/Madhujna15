@@ -18,7 +18,7 @@
 | Project | Tech | Status |
 |---|---|---|
 | HRMS Platform | React.js, Redux, Material-UI | ✅ Internship |
-| Job portal | React + Spring Boot + MySQL | 🔨 In Progress |
+| StockPilot | React + Spring Boot + MySQL | Hackathon|
 
 ---
 🔗 [LinkedIn](https://linkedin.com/in/madhujna-valluru-667392227)
